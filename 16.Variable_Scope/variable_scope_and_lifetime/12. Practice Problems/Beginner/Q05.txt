@@ -1,0 +1,5 @@
+"""Explain the difference between scope and lifetime in your own words."""
+
+scope is that where we can access the variable
+
+lifetime is the time for which variable binding stays

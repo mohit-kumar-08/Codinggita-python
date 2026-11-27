@@ -1,0 +1,3 @@
+Q:- Explain why variable names such as list, str, and sum should usually be avoided.
+
+Ans:- variable names such as list, str and sum should usually be avoided as they are reserved keywords which are use to perform a certain task. If we use them as variable name then we can't use them to do the task they are created for.
