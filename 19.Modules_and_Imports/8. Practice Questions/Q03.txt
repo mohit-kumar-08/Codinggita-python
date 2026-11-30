@@ -1,0 +1,3 @@
+Q:- What is the difference between import math and from math import sqrt?
+
+Ans:- `import math` loads the whole math module whereas `from math import sqrt` loads only the sqrt function from the math module.

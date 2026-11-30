@@ -1,0 +1,3 @@
+Q:- What is a Python module?
+
+Ans:- A python module is a .py file. We can write python code in it and run it.

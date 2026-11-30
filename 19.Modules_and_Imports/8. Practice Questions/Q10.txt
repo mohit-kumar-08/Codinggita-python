@@ -1,0 +1,3 @@
+Q:- Explain the purpose of if __name__ == "__main__" with an example.
+
+Ans:- `__name__ == "__main__"` is used to stop code of module from executing in the module, we are imprting ths.

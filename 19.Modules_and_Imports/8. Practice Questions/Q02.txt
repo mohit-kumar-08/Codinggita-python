@@ -1,0 +1,3 @@
+Q:- Why do we use modules in Python?
+
+Ans:- We use modules in Python so we can put repeating blocks of codes in a module and then call them in any module we are working so that readibility of our code increase.

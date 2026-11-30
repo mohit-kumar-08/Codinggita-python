@@ -1,0 +1,3 @@
+Q:- Name five standard library modules.
+
+Ans:- math, random, statistics, calendar, datetime
